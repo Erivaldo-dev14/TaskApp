@@ -8,7 +8,7 @@ namespace TaskApp.Services
     public static class TaskService
     {
 
-        public static List<TodoTask> Tasks = new List<TodoTask>();
+        private static List<TodoTask> Tasks = new List<TodoTask>();
         
 
 
